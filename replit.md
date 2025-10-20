@@ -1,4 +1,4 @@
-# SoftwareTech Solutions - Portal Corporativo
+# GSOLPE - Portal Corporativo
 
 ## Overview
 Portal web corporativo para empresa de soluciones de software especializada en sistemas empresariales para diferentes industrias en Perú (minería, retail, logística, manufactura). El sitio presenta servicios, productos y dashboards con OpenData de Perú.

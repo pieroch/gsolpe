@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { Link } from "wouter";
+import logoImage from '../assets/gsolpe-logo.png';
 
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -39,10 +40,14 @@ export function Navigation() {
           <Link href="/" data-testid="link-home">
             <div className="flex items-center gap-2 cursor-pointer hover-elevate active-elevate-2 px-2 py-1 rounded-md -ml-2">
               <div className="w-8 h-8 sm:w-10 sm:h-10 bg-primary rounded-md flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-sm sm:text-lg">ST</span>
+                <img
+		  src={logoImage}
+		  alt="GSOLPE"
+		  className="h-6 w-auto"
+		/>
               </div>
               <span className="font-bold text-base sm:text-xl text-foreground">
-                SoftwareTech
+                GSOLPE
               </span>
             </div>
           </Link>

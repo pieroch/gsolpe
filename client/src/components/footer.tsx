@@ -1,6 +1,7 @@
 import { Mail, Phone, MapPin, Linkedin, Twitter, Facebook } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import logoImage from '../assets/gsolpe-logo.png';
 
 export function Footer() {
   const scrollToSection = (id: string) => {
@@ -20,12 +21,16 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <div className="w-10 h-10 bg-primary rounded-md flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-lg">ST</span>
+                <img
+  		  src={logoImage}
+  		  alt="GSOLPE"
+  		  className="h-6 w-auto"
+		/>
               </div>
-              <span className="font-bold text-xl text-foreground">SoftwareTech</span>
+              <span className="font-bold text-xl text-foreground">GSOLPE</span>
             </div>
             <p className="text-muted-foreground text-sm mb-4">
-              Soluciones de software innovadoras para empresas en Perú y Latinoamérica.
+              GSOLPE - Soluciones Globales de software innovador para empresas en Perú y Latinoamérica.
             </p>
             <div className="flex gap-2">
               <Button
@@ -173,7 +178,7 @@ export function Footer() {
 
         <div className="mt-12 pt-8 border-t">
           <p className="text-center text-sm text-muted-foreground" data-testid="text-copyright">
-            © {new Date().getFullYear()} SoftwareTech Solutions. Todos los derechos reservados.
+            © {new Date().getFullYear()} GSOLPE. Todos los derechos reservados.
           </p>
         </div>
       </div>
